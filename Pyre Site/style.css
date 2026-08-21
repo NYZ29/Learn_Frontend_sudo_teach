@@ -1,8 +1,41 @@
-body, a {
-    color:#99179c;
-    font-family: cursive;
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+@font-face {
+    font-family: Mamba;
+    src: url(fonts/Oswald-VariableFont_wght.ttf);
+    font-display: swap;
 }
 
-ul {
-    color:green;
+body {
+    /* font-family: Roboto, sans-serif; 
+    font-size: 1.2em; 
+    line-height: 1.4em; */
+    letter-spacing: 0.02em;
+    font: 1,2em/1.4em Roboto, sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6, .keyFeatures {
+    font-family: Mamba;
+}
+
+.keyFeatures {
+    font-size: 1.2em;
+}
+
+#reviews span {
+    font-style: italic;
+    font-weight: bold;
+    font-variant: small-caps;
+}
+
+a {
+    text-decoration: none;
+}
+
+footer {
+    text-align: right;
+}
+
+#trailer {
+    text-align: center;
 }
