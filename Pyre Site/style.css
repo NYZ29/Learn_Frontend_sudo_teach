@@ -39,3 +39,14 @@ footer {
 #trailer {
     text-align: center;
 }
+
+html {
+    /*background-image: url("img/pyre_backgound.png");
+    background-size: 120em;
+    background-repeat: no-repeat;
+    background-color: #010101;
+    background-attachment: fixed;
+    background-position: center top;*/
+
+    background: fixed #010101 url(img/pyre_backgound.png) no-repeat center top/120em;
+}
