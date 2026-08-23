@@ -12,6 +12,7 @@ body {
     line-height: 1.4em; */
     letter-spacing: 0.02em;
     font: 1,2em/1.4em Roboto, sans-serif;
+    margin: 0;
 }
 
 h1, h2, h3, h4, h5, h6, .keyFeatures {
@@ -49,4 +50,50 @@ html {
     background-position: center top;*/
 
     background: fixed #010101 url(img/pyre_backgound.png) no-repeat center top/120em;
+}
+
+header {
+    height: 4.2em;
+    background-image: linear-gradient(rgb(0,0,0), rgba(0,0,0,0));
+    font-family: Mamba;
+}
+
+nav {
+    max-width: 93em;
+    height: 4.2em;
+    margin: 0 auto;
+    background-image: url(img/logo.png);
+    background-repeat: no-repeat;
+    background-size: 4em;
+    background-position: 0.5em;
+    overflow: hidden;
+}
+
+nav ul {
+    height: 1.5em;
+    margin-left: auto;
+    list-style-type: none;
+}
+
+nav ul li {
+    float: right;
+    padding: 0 1em;
+    text-transform: uppercase;
+    color: #878787;
+}
+
+nav ul li a:link {
+    color: #878787;
+}
+
+nav ul li a:visited {
+    color: #6c1780;
+}
+
+nav ul li a:hover {
+    color: azure;
+}
+
+nav ul li a:active {
+    color: yellow;
 }
