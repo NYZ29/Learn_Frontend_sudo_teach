@@ -6,6 +6,10 @@
     font-display: swap;
 }
 
+:root {
+    --myDarkVioletColor:#6c1780;
+}
+
 body {
     /* font-family: Roboto, sans-serif; 
     font-size: 1.2em; 
@@ -13,6 +17,7 @@ body {
     letter-spacing: 0.02em;
     font: 1,2em/1.4em Roboto, sans-serif;
     margin: 0;
+    color: white;
 }
 
 h1, h2, h3, h4, h5, h6, .keyFeatures {
@@ -87,7 +92,7 @@ nav ul li a:link {
 }
 
 nav ul li a:visited {
-    color: #6c1780;
+    color: var(--myDarkVioletColor);
 }
 
 nav ul li a:hover {
@@ -95,5 +100,71 @@ nav ul li a:hover {
 }
 
 nav ul li a:active {
+    color: yellow;
+}
+
+main {
+    overflow: hidden;
+}
+
+main figure {
+    width: 15.8em;
+    margin: 1.7em auto 0 auto;
+}
+
+main figure img {
+    width: 100%;
+}
+
+main p {
+    font-family: Georgia, serif;
+    text-align: center;
+    font-size: 1.3em;
+    text-transform: uppercase;
+    line-height: 1.5em;
+    text-shadow: 0 0 0.3em black;
+}
+
+#services {
+    margin: 2.1em;
+    text-align: center;
+}
+
+#services img {
+    height: 3.6em;
+    padding: 0 0.8em;
+    filter: drop-shadow(0 0 0.2em rgb(0, 0, 0, 0.5));
+    transition-property: transform;
+    transition-duration: 400ms;
+}
+
+#services img:hover {
+    transform: scale(1.5);
+}
+
+#clickToBuy {
+    display: block;
+    font-size: 2.1em;
+    width: 10em;
+    height: 1em;
+    margin: 0.9em auto;
+    font-family: Georgia, serif;
+    text-align: center;
+    text-transform: uppercase;
+    border: 2px solid black;
+    border-image-source: linear-gradient(90deg, rgba(0,0,0,0), white, rgba(0,0,0,0));
+    border-image-slice: 1;
+    padding-bottom: 0.2em;
+}
+
+#clickToBuy:link {
+    color: white;
+}
+
+#clickToBuy:visited {
+    color: var(--myDarkVioletColor);
+}
+
+#clickToBuy:hover, #clickToBuy:active {
     color: yellow;
 }
