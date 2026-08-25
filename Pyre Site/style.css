@@ -28,12 +28,6 @@ h1, h2, h3, h4, h5, h6, .keyFeatures {
     font-size: 1.2em;
 }
 
-#reviews span {
-    font-style: italic;
-    font-weight: bold;
-    font-variant: small-caps;
-}
-
 a {
     text-decoration: none;
 }
@@ -167,4 +161,80 @@ main p {
 
 #clickToBuy:hover, #clickToBuy:active {
     color: yellow;
+}
+
+div#trailer {
+    width: 45em;
+    height: 25.3em;
+    margin: 0 auto;
+}
+
+div#trailer iframe {
+    border: initial;
+    width: inherit;
+    height: inherit;
+}
+
+section {
+    width: 60em;
+    font-family: Mamba;
+    margin: 2em auto 0 auto;
+    text-shadow: black 0px 0px 0.3em;
+    display: flex;
+    align-items: center;
+}
+
+#forTable {
+    flex-basis: 50%;
+    font-size: 1.2em;
+}
+
+#forTable table {
+    border-spacing: 0;
+}
+
+#forTable table th {
+    text-transform: uppercase;
+    border-bottom: 0.1em white solid;
+    padding: 0.5em 1.5em;
+    background-color: rgba(0,0,0,0.5);
+    color: yellow;
+}
+
+#forTable table td {
+    padding: 0.6em 1.5em;
+}
+
+#forTable table tr:nth-child(even) {
+    background-color: rgba(0,0,0,0.5);
+}
+
+#forTable table tr:nth-child(odd) {
+    background-color: rgba(0,0,0,0.2);
+}
+
+#reviews {
+    flex-basis: 50%;
+    font-size: 1.2em;
+    line-height: 1.3em;
+}
+
+#reviews h2, #reviews p {
+    border-bottom: 0.1em white solid;
+    padding-bottom: 0.5em;
+    margin: 0.5em 0;
+}
+
+#reviews h2 {
+    padding-bottom: 0.7em;
+    font-size: 1.6em;
+}
+
+#reviews span {
+    color: yellow;
+    line-height: 1.6em;
+}
+
+#reviews p:last-child {
+    border-bottom: none;
 }
