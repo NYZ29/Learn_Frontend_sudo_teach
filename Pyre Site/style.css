@@ -7,7 +7,7 @@
 }
 
 :root {
-    --myDarkVioletColor:#6c1780;
+    --visitedColor:#ffb081;
 }
 
 body {
@@ -86,7 +86,7 @@ nav ul li a:link {
 }
 
 nav ul li a:visited {
-    color: var(--myDarkVioletColor);
+    color: var(--visitedColor);
 }
 
 nav ul li a:hover {
@@ -156,7 +156,7 @@ main p {
 }
 
 #clickToBuy:visited {
-    color: var(--myDarkVioletColor);
+    color: var(--visitedColor);
 }
 
 #clickToBuy:hover, #clickToBuy:active {
@@ -237,4 +237,11 @@ section {
 
 #reviews p:last-child {
     border-bottom: none;
+}
+
+[MyAttribute] {
+    background-color: rgba(0,0,0,0);
+    margin-top: 3em;
+    overflow: hidden;
+    text-align: center;
 }
