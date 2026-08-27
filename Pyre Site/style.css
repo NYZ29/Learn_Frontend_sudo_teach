@@ -293,3 +293,71 @@ section {
         transform: translateZ(0) rotateY(0);
     }
 }
+
+[OtherGames] {
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
+
+h1#buy {
+    width: 10em;
+    margin: 1em auto;
+    text-transform: uppercase;
+    padding: .5em;
+    border: 2px solid black;
+    border-image-source: linear-gradient(90deg, rgba(0,0,0,0), white, rgba(0,0,0,0));
+    border-image-slice: 1;
+    text-shadow: 0 0 1em black;
+}
+
+div#grid {
+    max-width: 80em;
+    margin: 0 auto;
+    background-color: rgba(0,0,0,0.5);
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+}
+
+div#grid figure {
+    margin-top: 2em;
+}
+
+form {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(20em, 1fr));
+    margin-top: .7em;
+}
+
+input, select, textarea {
+    width: 90%;
+    height: 3em;
+    border-radius: .5em;
+    border: none;
+    font-size: .8em;
+    padding-left: 1em;
+}
+
+input[type="checkbox"], input[type="radio"] {
+    width: 1.5em;
+    height: 2em;
+    margin-right: 1em;
+}
+
+input[type="submit"] {
+    width: 7em;
+    font-size: 1em;
+    height: 2.5em;
+    padding-right: 1em;
+    margin-bottom: 2em;
+}
+
+input[type="submit"]:hover {
+    background-color: yellow;
+}
+
+textarea {
+    height: 19.5em;
+    font-size: 1em;
+    padding: .5em;
+}
