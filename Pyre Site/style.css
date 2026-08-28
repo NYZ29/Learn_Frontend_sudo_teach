@@ -176,7 +176,8 @@ div#trailer iframe {
 }
 
 section {
-    width: 60em;
+    max-width: 60em;
+    flex-wrap: wrap;
     font-family: Mamba;
     margin: 2em auto 0 auto;
     text-shadow: black 0px 0px 0.3em;
@@ -360,4 +361,71 @@ textarea {
     height: 19.5em;
     font-size: 1em;
     padding: .5em;
+}
+
+#MobileButton {
+    display: none;
+}
+
+@media (max-width:1000px) {
+    #forDesktop {
+        display: none;
+    }
+
+    div#trailer {
+        width: 100%;
+        height: 15em;
+    }
+
+    #forTable, #reviews {
+        flex: 100%;
+    }
+
+    #reviews {
+        padding: 0 0.5em;
+    }
+
+    [MyAttribute] {
+        margin-top: 1em;
+        position: static;
+    }
+
+    #fourGames {
+        margin: 0 0 0 -4em;
+    }
+
+    #fourGames a {
+        margin: 0 auto;
+    }
+
+    h1#buy {
+        margin-top: 0;
+        margin-bottom: 0;
+    }
+
+    div#grid {
+        grid-template-columns: 1fr;
+    }
+
+    div#grid figure img {
+        width: 100%;
+    }
+
+    div#grid form {
+        padding: .5em;
+        padding-left: 1.2em;
+    }
+
+    #MobileButton {
+        display: block;
+        margin-bottom: 0;
+    }
+
+    #notMobileButton {
+        display: none;
+    }
+
+    #two p:first-child {
+        margin-top: 0;
+    }
 }

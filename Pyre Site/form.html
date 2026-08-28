@@ -11,7 +11,7 @@
 
 <body>
     <header>
-        <nav>
+        <nav id="forDesktop">
             <ul>
                 <li><a href="form.html">Коллекционное издание</a></li>
                 <li><a href="otherGames.html">Все игры Supergiant Games</a></li>
@@ -38,7 +38,7 @@
                 <p>Телефон:<br> <input type="tel" placeholder="+7 999 999 99 99"></p>
                 <p>Дата рождения:<br> <input type="date"></p>
                 <p>Я живу в России:<br> <input type="checkbox"></p>
-                <p><input type="submit" value="Заказать!"></p>
+                <p id="notMobileButton"><input type="submit" value="Заказать!"></p>
             </div>
 
             <div id="two">
@@ -57,6 +57,7 @@
                 <p>Комментарий: <br>
                     <textarea cols="50" rows="10"></textarea>
                 </p>
+                <p id="MobileButton"><input type="submit" value="Заказать!"></p>
             </div>
         </form>
     </div>
